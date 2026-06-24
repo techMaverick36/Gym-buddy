@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.DS_Store
+*.tsbuildinfo
+expo-env.d.ts
+
+# Firebase Admin service-account key — a SERVER secret, must never be committed
+# or bundled into the app. Belongs in the backend's env, not here.
+*-firebase-adminsdk-*.json
