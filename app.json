@@ -26,7 +26,8 @@
     "plugins": [
       "expo-router",
       "expo-notifications",
-      "expo-web-browser"
+      "expo-web-browser",
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": false
@@ -42,6 +43,12 @@
         "projectId": "2b62236f-72e8-4bf9-a582-83062f623f6c"
       }
     },
-    "owner": "dom337"
+    "owner": "dom337",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/2b62236f-72e8-4bf9-a582-83062f623f6c"
+    }
   }
 }
